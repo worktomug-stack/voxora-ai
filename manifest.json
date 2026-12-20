@@ -1,0 +1,14 @@
+
+{
+  "name": "VOXORA AI Voice Studio",
+  "short_name": "VOXORA",
+  "description": "Multilingual AI text to speech studio",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101010",
+  "theme_color": "#101010",
+  "lang": "en",
+  "icons": []
+}
