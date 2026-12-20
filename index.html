@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <title>VOXORA - AI Voice Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">VOXORA<span>®</span></div>
+    <div class="credits">✦ <b id="credits">500</b> kredi</div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">AI VOICE STUDIO</p>
+      <h1>Words become<br><span>voice.</span></h1>
+      <p class="subtitle">Turn your text into natural-sounding speech.</p>
+    </section>
+
+    <section class="panel">
+      <label for="language">1. Choose language / Dil seç</label>
+      <select id="language">
+        <option value="tr-TR">Türkçe</option>
+        <option value="en-US">English</option>
+        <option value="de-DE">Deutsch</option>
+        <option value="fr-FR">Français</option>
+        <option value="es-ES">Español</option>
+        <option value="it-IT">Italiano</option>
+        <option value="pt-PT">Português</option>
+        <option value="nl-NL">Nederlands</option>
+        <option value="ar-SA">العربية</option>
+        <option value="hi-IN">हिन्दी</option>
+        <option value="ru-RU">Русский</option>
+        <option value="zh-CN">中文</option>
+        <option value="ja-JP">日本語</option>
+        <option value="ko-KR">한국어</option>
+        <option value="pl-PL">Polski</option>
+      </select>
+
+      <label for="voice">2. Choose your voice / Sesini seç</label>
+      <select id="voice">
+        <option value="female">Soft Female – Yumuşak kadın</option>
+        <option value="male">Deep Male – Tok erkek</option>
+        <option value="narrator">Narrator – Anlatıcı</option>
+        <option value="energetic">Energetic – Enerjik</option>
+      </select>
+
+      <label for="text">3. Your text / Metnin</label>
+      <textarea id="text" maxlength="2000" placeholder="Type or paste your text here... / Metnini buraya yaz..."></textarea>
+      <div class="counter"><span id="count">0</span> / 2000</div>
+
+      <button id="generate">▶ Create voice / Ses oluştur</button>
+      <p id="status" class="status">Choose a language and enter your text.</p>
+    </section>
+
+    <section class="panel reward">
+      <div>
+        <h2>Earn free credits</h2>
+        <p>Watch an ad and earn extra credits.</p>
+      </div>
+      <button id="reward" class="secondary">▶ Watch ad</button>
+      <p class="small">Rewarded ads will be connected later.</p>
+    </section>
+
+    <footer>VOXORA · AI VOICE STUDIO</footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
